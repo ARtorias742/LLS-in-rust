@@ -1,0 +1,24 @@
+[package]
+name = "lls-in-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Low-latency systems primitives in Rust: a lock-free SPSC ring buffer and CLI benchmark"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/ARtorias742/LLS-in-rust"
+readme = "README.md"
+keywords = ["low-latency", "lock-free", "ring-buffer", "spsc", "rust"]
+categories = ["concurrency", "command-line-utilities"]
+
+[lib]
+name = "lls_in_rust"
+path = "src/lib.rs"
+
+[[bin]]
+name = "lls-in-rust"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

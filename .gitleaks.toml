@@ -1,0 +1,8 @@
+title = "LLS-in-rust gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Allow test fixture tokens"
+paths = ['''tests/.*''']
