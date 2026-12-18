@@ -74,3 +74,13 @@ See [CHANGELOG.md](CHANGELOG.md).
 ## License
 
 GPL-3.0-or-later — see [LICENSE](LICENSE).
+
+---
+
+## Configuration
+
+Copy `.env.example` to `.env` and fill in real values; never commit `.env`.
+
+| Variable | Purpose |
+|---|---|
+| `RUST_LOG` | environment variable (see `.env.example`) |
